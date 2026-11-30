@@ -1,0 +1,7 @@
+# Approximate calibration from an A4 sheet held 15 cm from the integrated camera.
+# Recalibrate if you use a different camera or image resolution.
+focal_length_px: 460.0
+object_heights_m:
+  cone: 0.30
+  barrier: 0.90
+  stop_sign: 0.75

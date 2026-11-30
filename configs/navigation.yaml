@@ -1,0 +1,7 @@
+path: C:/Users/Lenovo/Documents/Codex/2026-11-29/please-find-the-readme-file-attached/outputs/robotics-navigation/data/navigation
+train: images/train
+val: images/val
+names:
+  0: cone
+  1: barrier
+  2: stop_sign

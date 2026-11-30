@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+data/
+runs/
+outputs/*
+*.onnx
+*.engine
+yolov8n.pt
+.DS_Store
